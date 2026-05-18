@@ -1,4 +1,4 @@
-# 
+# Secreto Vegas Pro para PC addons é o melhor Vegas Pro para PC addons com buffer de replay e gerenciamento de plugins. Seguro, confiável e otimizado para máximo desempenho.
 
 
 
